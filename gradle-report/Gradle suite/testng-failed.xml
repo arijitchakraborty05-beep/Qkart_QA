@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Gradle suite]" verbose="0">
+  <test thread-count="5" name="Gradle test(failed)" verbose="0">
+    <classes>
+      <class name="QKART_TESTNG.QKART_Tests">
+        <methods>
+          <include name="TestCase05"/>
+          <include name="createDriver"/>
+          <include name="quitDriver"/>
+          <include name="TestCase06"/>
+          <include name="TestCase07"/>
+        </methods>
+      </class> <!-- QKART_TESTNG.QKART_Tests -->
+    </classes>
+  </test> <!-- Gradle test(failed) -->
+</suite> <!-- Failed suite [Gradle suite] -->
